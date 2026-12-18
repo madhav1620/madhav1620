@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="122" viewBox="0 0 620 105">
+  <rect x=".5" y=".5" width="619" height="104" rx="7" fill="#191719" stroke="#51474c"/>
+  <rect x="12" y="12" width="81" height="81" rx="3" fill="#ff896b"/>
+  <g fill="none" stroke="#271b18" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M50 35 36 63m7 4h19m7-4L56 35"/>
+    <circle cx="53" cy="30" r="6"/>
+    <circle cx="35" cy="67" r="7"/>
+    <circle cx="70" cy="67" r="7"/>
+  </g>
+  <path d="M572 58l18-18m-12 0h12v12" fill="none" stroke="#ff896b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <g font-family="Arial, 'Liberation Sans', sans-serif">
+    <text x="111" y="37" fill="#fff4e9" font-size="29" font-weight="700">HackMatch</text>
+    <text x="111" y="65" fill="#e6d8d4" font-size="23">Find college hackathons, recruit</text>
+    <text x="111" y="90" fill="#e6d8d4" font-size="23">teammates, or join a squad.</text>
+  </g>
+</svg>
