@@ -15,8 +15,19 @@
     .mono { font-family: Consolas, "Liberation Mono", monospace; letter-spacing: 2px; }
     .trace { stroke-dasharray: 100 100; }
     @media (prefers-reduced-motion: no-preference) {
+      .name { animation: arrive 1s cubic-bezier(.2, .7, .2, 1) both; }
+      .sweep { animation: sweep 4.2s ease-out both; }
       .trace { animation: plot 4.2s cubic-bezier(.42, 0, .25, 1) both; }
       .node { animation: mark 4.2s ease-out both; }
+    }
+    @keyframes arrive {
+      from { opacity: .35; transform: translateX(12px); }
+      to { opacity: 1; transform: translateX(0); }
+    }
+    @keyframes sweep {
+      0%, 8% { opacity: 0; transform: translateX(0); }
+      14%, 64% { opacity: .75; }
+      78%, 100% { opacity: 0; transform: translateX(310px); }
     }
     @keyframes plot {
       0%, 12% { stroke-dashoffset: 100; }
@@ -35,11 +46,12 @@
     <path d="M34 64h450M34 203h450" stroke="#656064"/>
     <text x="34" y="45" class="mono" font-size="14" fill="#c9c2be">MADHAV1620</text>
     <text x="484" y="45" class="mono" font-size="14" fill="#ff9b82" text-anchor="end">NOIDA, IN</text>
-    <text x="28" y="170" font-family="Arial, 'Liberation Sans', sans-serif" font-size="112" font-weight="700" letter-spacing="-7" fill="#fff4e9">Madhav<tspan fill="#ff896b">.</tspan></text>
+    <text class="name" x="28" y="170" font-family="Arial, 'Liberation Sans', sans-serif" font-size="112" font-weight="700" letter-spacing="-7" fill="#fff4e9">Madhav<tspan fill="#ff896b">.</tspan></text>
     <text x="34" y="242" class="mono" font-size="22" fill="#fff4e9">CODE + AI WORKFLOWS</text>
 
     <rect x="536" y="18" width="310" height="242" fill="url(#dots)" stroke="#6b3b31"/>
     <path d="M536 52h310M536 226h310M691 52v174M536 139h310" fill="none" stroke="#6b3b31" stroke-opacity="0.65"/>
+    <path class="sweep" d="M536 53v172" fill="none" stroke="#fff4e9" stroke-width="2" opacity="0"/>
     <text x="549" y="41" class="mono" font-size="13" fill="#261915">SIGNAL STUDY</text>
     <text x="833" y="41" class="mono" font-size="13" fill="#261915" text-anchor="end">FIG. 01</text>
     <text x="549" y="249" class="mono" font-size="13" fill="#261915">INPUT</text>

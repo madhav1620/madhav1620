@@ -2,10 +2,17 @@
   <style>
     @media (prefers-reduced-motion: no-preference) {
       .waveform { stroke-dasharray: 1; animation: draw-waveform 1.6s .2s ease-out both; }
+      .scan { animation: scan-screen 3.8s .2s linear both; }
     }
     @keyframes draw-waveform {
       from { stroke-dashoffset: 1; }
       to { stroke-dashoffset: 0; }
+    }
+    @keyframes scan-screen {
+      0%, 45%, 54%, 100% { opacity: 0; }
+      7%, 39%, 61%, 94% { opacity: .85; }
+      0%, 46%, 54% { transform: translateX(0); }
+      45%, 100% { transform: translateX(40px); }
     }
   </style>
   <rect x=".5" y=".5" width="619" height="104" rx="7" fill="#191719" stroke="#51474c"/>
@@ -14,6 +21,7 @@
     <rect x="26" y="29" width="53" height="46" rx="3"/>
     <path d="M26 39h53M34 34h1m5 0h1m5 0h1"/>
     <path class="waveform" pathLength="1" d="M34 62h8l4-10 7 15 6-20 5 15h7"/>
+    <path class="scan" d="M32 42v30" stroke="#fff4e9" opacity="0"/>
   </g>
   <path d="M572 58l18-18m-12 0h12v12" fill="none" stroke="#ff896b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   <g font-family="Arial, 'Liberation Sans', sans-serif">

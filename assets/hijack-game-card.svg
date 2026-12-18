@@ -6,13 +6,19 @@
   </defs>
   <style>
     @media (prefers-reduced-motion: no-preference) {
-      .peek { animation: peek-out 2.2s .4s ease-in-out both; }
+      .peek { animation: peek-out 3.6s .4s ease-in-out both; }
+      .pupil { animation: look-around 3.6s .4s ease-in-out both; }
     }
     @keyframes peek-out {
       0% { transform: translateX(-20px); }
       38%, 56% { transform: translateX(0); }
       68% { transform: translateX(-16px); }
       87%, 100% { transform: translateX(0); }
+    }
+    @keyframes look-around {
+      0%, 34%, 68%, 100% { transform: translateX(0); }
+      43%, 52% { transform: translateX(2.5px); }
+      89%, 94% { transform: translateX(-2.5px); }
     }
   </style>
   <rect x=".5" y=".5" width="619" height="104" rx="7" fill="#191719" stroke="#51474c"/>
@@ -22,7 +28,7 @@
     <g clip-path="url(#opening)">
       <g class="peek">
         <path d="M48 49c4-5 10-5 14 0-4 5-10 5-14 0z"/>
-        <circle cx="55" cy="49" r="1" fill="#271b18" stroke="none"/>
+        <circle class="pupil" cx="55" cy="49" r="1.8" fill="#271b18" stroke="none"/>
       </g>
     </g>
   </g>
