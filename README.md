@@ -1,15 +1,12 @@
-![Madhav — a chess notebook cover with a knight moving from b1 to c3](assets/knight-study.svg)
+![Madhav — code and AI workflows. An animated signal traces an orbit on a coral plotting grid.](assets/signal-study.svg)
 
-I’m Madhav. I build Windows tools, make small games, and tinker with simulations.
+**Studying at Jaypee, Noida** · `C` `Python` `HTML` `SQL`
 
-[Play chess with me ↗](https://www.chess.com/member/gheekhatammeraab) · `gheekhatammeraab`
+### Selected work
 
-### From the workbench
+- [**aether-sysmon**](https://github.com/madhav1620/aether-sysmon) · Windows process and port monitor
+- [**HijackGame**](https://github.com/madhav1620/HijackGame) · Third-person Unity obstacle course
+- [**Physics_simulation**](https://github.com/madhav1620/Physics_simulation) · Newtonian motion experiments
+- [**HackMatch**](https://github.com/madhav1620/HackMatch) · Hackathon teammate finder
 
-**[aether-sysmon](https://github.com/madhav1620/aether-sysmon)** — A Windows dashboard for seeing what’s running locally: shells, open ports, databases, and dev servers.
-
-**[HijackGame](https://github.com/madhav1620/HijackGame)** — A third-person Unity obstacle course built around crouching, cover, and peeking around walls.
-
-**[Physics_simulation](https://github.com/madhav1620/Physics_simulation)** — A small experiment with Newtonian motion.
-
-**[HackMatch](https://github.com/madhav1620/HackMatch)** — A project for finding teammates at hackathons.
+<p align="right"><sub><a href="https://www.chess.com/member/gheekhatammeraab">♞ Chess.com ↗</a></sub></p>
