@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="122" viewBox="0 0 620 105">
+  <defs>
+    <clipPath id="tile"><rect x="12" y="12" width="81" height="81" rx="3"/></clipPath>
+  </defs>
+  <style>
+    .shine, .impact { opacity: 0; }
+    @media (prefers-reduced-motion: no-preference) {
+      .projectile { animation: flight 3s linear infinite; }
+      .impact { animation: impact 3s ease-out infinite; }
+      .shine { animation: shine 5s 2.4s ease-in-out infinite; }
+      .arrow { animation: nudge 2.5s .8s ease-in-out infinite; }
+    }
+    @keyframes flight {
+      0% { opacity: 0; transform: translate(-19px, 24px); }
+      4% { opacity: 1; transform: translate(-17px, 20px); }
+      16% { transform: translate(-9.5px, 6px); }
+      33% { transform: translate(0, 0); }
+      49% { transform: translate(9.5px, 6px); }
+      65% { transform: translate(19px, 24px); }
+      75% { transform: translate(22px, 17px); }
+      86%, 92% { opacity: 1; transform: translate(23px, 24px); }
+      100% { opacity: 0; transform: translate(23px, 24px); }
+    }
+    @keyframes impact {
+      0%, 64% { opacity: 0; stroke-dashoffset: 0; }
+      66% { opacity: 1; stroke-dashoffset: 0; }
+      84%, 100% { opacity: 0; stroke-dashoffset: -10; }
+    }
+    @keyframes shine {
+      0%, 60% { opacity: 1; transform: translateX(0); }
+      100% { opacity: 1; transform: translateX(140px); }
+    }
+    @keyframes nudge {
+      0%, 75%, 100% { transform: translate(0, 0); }
+      86% { transform: translate(4px, -4px); }
+    }
+  </style>
+  <rect x=".5" y=".5" width="619" height="104" rx="7" fill="#191719" stroke="#51474c"/>
+  <rect x="12" y="12" width="81" height="81" rx="3" fill="#ff896b"/>
+  <g fill="none" stroke="#271b18" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M31 30v43h48"/>
+    <path d="M36 67q19-48 38 0" stroke-dasharray="2 4"/>
+    <circle class="projectile" cx="55" cy="43" r="3.5" fill="#271b18" stroke="none"/>
+    <path class="impact" d="m72 62-6-5m11 5 6-5" stroke="#fff4e9" stroke-dasharray="10"/>
+  </g>
+  <g clip-path="url(#tile)"><polygon class="shine" points="-10,0 2,0 -18,110 -30,110" fill="#fff4e9" fill-opacity=".35"/></g>
+  <path class="arrow" d="M572 58l18-18m-12 0h12v12" fill="none" stroke="#ff896b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <g font-family="Arial, 'Liberation Sans', sans-serif">
+    <text x="111" y="37" fill="#fff4e9" font-size="29" font-weight="700">Physics_simulation</text>
+    <text x="111" y="65" fill="#e6d8d4" font-size="23">Test projectiles and free fall</text>
+    <text x="111" y="90" fill="#e6d8d4" font-size="23">with adjustable gravity and drag.</text>
+  </g>
+</svg>
