@@ -1,9 +1,23 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="720" height="122" viewBox="0 0 620 105">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .connection { stroke-dasharray: 1; animation: connect 950ms .85s ease-out both; }
+      .match { animation: confirm 800ms 1.55s ease-out both; }
+    }
+    @keyframes connect {
+      from { stroke-dashoffset: 1; }
+      to { stroke-dashoffset: 0; }
+    }
+    @keyframes confirm {
+      0%, 100% { fill: #ff896b; }
+      55% { fill: #fff4e9; }
+    }
+  </style>
   <rect x=".5" y=".5" width="619" height="104" rx="7" fill="#191719" stroke="#51474c"/>
   <rect x="12" y="12" width="81" height="81" rx="3" fill="#ff896b"/>
   <g fill="none" stroke="#271b18" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M50 35 36 63m7 4h19m7-4L56 35"/>
-    <circle cx="53" cy="30" r="6"/>
+    <path class="connection" pathLength="1" d="M38 61 50 35M42 67h21m3-6L56 35"/>
+    <circle class="match" cx="53" cy="30" r="6" fill="#ff896b"/>
     <circle cx="35" cy="67" r="7"/>
     <circle cx="70" cy="67" r="7"/>
   </g>

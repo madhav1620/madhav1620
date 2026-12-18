@@ -1,9 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="720" height="122" viewBox="0 0 620 105">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .waveform { stroke-dasharray: 1; animation: draw-waveform 1.6s .2s ease-out both; }
+    }
+    @keyframes draw-waveform {
+      from { stroke-dashoffset: 1; }
+      to { stroke-dashoffset: 0; }
+    }
+  </style>
   <rect x=".5" y=".5" width="619" height="104" rx="7" fill="#191719" stroke="#51474c"/>
   <rect x="12" y="12" width="81" height="81" rx="3" fill="#ff896b"/>
   <g fill="none" stroke="#271b18" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
     <rect x="26" y="29" width="53" height="46" rx="3"/>
-    <path d="M26 39h53M34 34h1m5 0h1m5 0h1M34 62h8l4-10 7 15 6-20 5 15h7"/>
+    <path d="M26 39h53M34 34h1m5 0h1m5 0h1"/>
+    <path class="waveform" pathLength="1" d="M34 62h8l4-10 7 15 6-20 5 15h7"/>
   </g>
   <path d="M572 58l18-18m-12 0h12v12" fill="none" stroke="#ff896b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   <g font-family="Arial, 'Liberation Sans', sans-serif">

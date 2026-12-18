@@ -1,9 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="720" height="122" viewBox="0 0 620 105">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .projectile { animation: flight 1.7s .65s linear both; }
+    }
+    @keyframes flight {
+      0% { transform: translate(-19px, 24px); }
+      25% { transform: translate(-9.5px, 6px); }
+      50% { transform: translate(0, 0); }
+      75% { transform: translate(9.5px, 6px); }
+      100% { transform: translate(19px, 24px); }
+    }
+  </style>
   <rect x=".5" y=".5" width="619" height="104" rx="7" fill="#191719" stroke="#51474c"/>
   <rect x="12" y="12" width="81" height="81" rx="3" fill="#ff896b"/>
   <g fill="none" stroke="#271b18" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M31 30v43h44M36 67q18-48 38 0"/>
-    <circle cx="54" cy="43" r="3.5" fill="#271b18" stroke="none"/>
+    <path d="M31 30v43h44"/>
+    <path d="M36 67q19-48 38 0" stroke-dasharray="2 4"/>
+    <circle class="projectile" cx="55" cy="43" r="3.5" fill="#271b18" stroke="none"/>
     <path d="M46 73v-3m12 3v-3m12 3v-3"/>
   </g>
   <path d="M572 58l18-18m-12 0h12v12" fill="none" stroke="#ff896b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
