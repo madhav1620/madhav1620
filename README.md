@@ -1,5 +1,7 @@
 ![Madhav — code and AI workflows. Studying at Jaypee, Noida.](assets/live/hero.svg)
 
+![A spider drops on its silk between two animated webs.](assets/live/spider.svg)
+
 ![Toolkit: C, Python, HTML, SQL, and AI as a speciality.](assets/live/toolkit.svg)
 
 ### Selected work
