@@ -1,6 +1,6 @@
 ![Madhav — code and AI workflows. Studying at Jaypee, Noida.](assets/live/hero-rb.svg)
 
-![A spider drops on its silk between two animated webs.](assets/live/spider-rb.svg)
+![A spider lowers itself on its silk between two webs, then climbs back up.](assets/live/spider-v4.svg)
 
 ![Toolkit: C, Python, HTML, SQL, and AI as a speciality.](assets/live/toolkit-rb.svg)
 
