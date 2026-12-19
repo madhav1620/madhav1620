@@ -18,8 +18,8 @@
       95%, 100% { opacity: 0; stroke-dashoffset: 0; }
     }
     @keyframes confirm {
-      0%, 25%, 42%, 100% { fill: #ff896b; }
-      32% { fill: #fff4e9; }
+      0%, 25%, 42%, 100% { fill: #e62429; }
+      32% { fill: #f4f5f8; }
     }
     @keyframes pass {
       0%, 35% { opacity: 0; transform: translate(0, 0); }
@@ -39,19 +39,19 @@
     }
   </style>
   <rect x=".5" y=".5" width="619" height="104" rx="7" fill="#191719" stroke="#51474c"/>
-  <rect x="12" y="12" width="81" height="81" rx="3" fill="#ff896b"/>
-  <g fill="none" stroke="#271b18" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="12" y="12" width="81" height="81" rx="3" fill="#e62429"/>
+  <g fill="none" stroke="#0f1633" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
     <path class="connection" pathLength="1" d="M38 61 50 35M42 67h21m3-6L56 35"/>
-    <circle class="match" cx="53" cy="30" r="6" fill="#ff896b"/>
+    <circle class="match" cx="53" cy="30" r="6" fill="#e62429"/>
     <circle cx="35" cy="67" r="7"/>
     <circle cx="70" cy="67" r="7"/>
-    <circle class="packet" cx="38" cy="61" r="2.5" fill="#fff4e9" stroke="none"/>
+    <circle class="packet" cx="38" cy="61" r="2.5" fill="#f4f5f8" stroke="none"/>
   </g>
-  <g clip-path="url(#tile)"><polygon class="shine" points="-10,0 2,0 -18,110 -30,110" fill="#fff4e9" fill-opacity=".35"/></g>
-  <path class="arrow" d="M572 58l18-18m-12 0h12v12" fill="none" stroke="#ff896b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <g clip-path="url(#tile)"><polygon class="shine" points="-10,0 2,0 -18,110 -30,110" fill="#f4f5f8" fill-opacity=".35"/></g>
+  <path class="arrow" d="M572 58l18-18m-12 0h12v12" fill="none" stroke="#e62429" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   <g font-family="Arial, 'Liberation Sans', sans-serif">
-    <text x="111" y="37" fill="#fff4e9" font-size="29" font-weight="700">HackMatch</text>
-    <text x="111" y="65" fill="#e6d8d4" font-size="23">Find college hackathons, recruit</text>
-    <text x="111" y="90" fill="#e6d8d4" font-size="23">teammates, or join a squad.</text>
+    <text x="111" y="37" fill="#f4f5f8" font-size="29" font-weight="700">HackMatch</text>
+    <text x="111" y="65" fill="#d6d9e3" font-size="23">Find college hackathons, recruit</text>
+    <text x="111" y="90" fill="#d6d9e3" font-size="23">teammates, or join a squad.</text>
   </g>
 </svg>

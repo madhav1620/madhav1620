@@ -21,7 +21,7 @@
       </g>
       <ellipse cx="0" cy="-6" rx="9" ry="8" fill="#1a1110"/>
       <ellipse cx="0" cy="9" rx="12" ry="13" fill="#1a1110"/>
-      <g class="eyes" fill="#fff4ef">
+      <g class="eyes" fill="#f4f5f8">
         <circle cx="-3.5" cy="-8" r="2.4"/><circle cx="3.5" cy="-8" r="2.4"/>
         <circle cx="-3" cy="-7.4" r="1" fill="#1a1110"/><circle cx="4" cy="-7.4" r="1" fill="#1a1110"/>
       </g>

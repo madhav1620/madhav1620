@@ -5,7 +5,7 @@
     <clipPath id="cover"><rect width="864" height="278" rx="8"/></clipPath>
     <clipPath id="ticker"><rect x="56" y="216" width="356" height="36"/></clipPath>
     <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse">
-      <circle cx="6" cy="6" r="0.8" fill="#613327" opacity="0.45"/>
+      <circle cx="6" cy="6" r="0.8" fill="#1d3c8f" opacity="0.45"/>
     </pattern>
     <ellipse id="orbit" rx="111" ry="38"/>
     <path id="signal" pathLength="100" d="M-111 0a111 38 0 1 0 222 0a111 38 0 1 0 -222 0"/>
@@ -89,18 +89,18 @@
 
   <g clip-path="url(#cover)">
     <rect width="864" height="278" fill="#191719"/>
-    <rect x="518" width="346" height="278" fill="#ff896b"/>
+    <rect x="518" width="346" height="278" fill="#e62429"/>
 
     <path d="M34 64h450M34 203h450" stroke="#656064"/>
     <text x="34" y="45" class="mono" font-size="14" fill="#c9c2be">MADHAV1620</text>
-    <text x="462" y="45" class="mono" font-size="14" fill="#ff9b82" text-anchor="end">JAYPEE · NOIDA</text>
-    <circle class="ring" cx="477" cy="40" r="4" fill="none" stroke="#ff896b" stroke-width="1.5"/>
-    <circle cx="477" cy="40" r="4" fill="#ff896b"/>
-    <text class="name" x="28" y="170" font-family="Arial, 'Liberation Sans', sans-serif" font-size="112" font-weight="700" letter-spacing="-7" fill="#fff4e9">Madhav<tspan fill="#ff896b">.</tspan></text>
+    <text x="462" y="45" class="mono" font-size="14" fill="#ff4a4f" text-anchor="end">JAYPEE · NOIDA</text>
+    <circle class="ring" cx="477" cy="40" r="4" fill="none" stroke="#e62429" stroke-width="1.5"/>
+    <circle cx="477" cy="40" r="4" fill="#e62429"/>
+    <text class="name" x="28" y="170" font-family="Arial, 'Liberation Sans', sans-serif" font-size="112" font-weight="700" letter-spacing="-7" fill="#f4f5f8">Madhav<tspan fill="#e62429">.</tspan></text>
 
-    <text x="34" y="243" class="mono" font-size="22" fill="#ff896b">›</text>
+    <text x="34" y="243" class="mono" font-size="22" fill="#e62429">›</text>
     <g clip-path="url(#ticker)">
-      <g class="mono" font-size="22" fill="#fff4e9">
+      <g class="mono" font-size="22" fill="#f4f5f8">
         <text class="word first" x="60" y="243">BUILDING WITH AI</text>
         <text class="word w2" x="60" y="243">C · PYTHON</text>
         <text class="word w3" x="60" y="243">HTML · SQL</text>
@@ -108,7 +108,7 @@
         <text class="word w5" x="60" y="243">CS @ JAYPEE NOIDA</text>
       </g>
     </g>
-    <g fill="#ff896b">
+    <g fill="#e62429">
       <rect class="bar" x="430" y="224" width="5" height="26"/>
       <rect class="bar b2" x="440" y="224" width="5" height="26"/>
       <rect class="bar b3" x="450" y="224" width="5" height="26"/>
@@ -117,25 +117,25 @@
       <rect class="bar b6" x="480" y="224" width="5" height="26"/>
     </g>
 
-    <rect x="536" y="18" width="310" height="242" fill="url(#dots)" stroke="#6b3b31"/>
-    <path d="M536 52h310M536 226h310M691 52v174M536 139h310" fill="none" stroke="#6b3b31" stroke-opacity="0.65"/>
-    <g fill="#fff4e9">
+    <rect x="536" y="18" width="310" height="242" fill="url(#dots)" stroke="#2a4fb0"/>
+    <path d="M536 52h310M536 226h310M691 52v174M536 139h310" fill="none" stroke="#2a4fb0" stroke-opacity="0.65"/>
+    <g fill="#f4f5f8">
       <rect class="twinkle" x="560" y="72" width="3" height="3" opacity=".4"/>
       <rect class="twinkle t2" x="814" y="80" width="3" height="3" opacity=".4"/>
       <rect class="twinkle t3" x="602" y="206" width="3" height="3" opacity=".4"/>
       <rect class="twinkle t4" x="792" y="198" width="3" height="3" opacity=".4"/>
       <rect class="twinkle t5" x="746" y="66" width="3" height="3" opacity=".4"/>
     </g>
-    <path class="sweep" d="M537 53v172" fill="none" stroke="#fff4e9" stroke-width="2" opacity="0"/>
-    <text x="549" y="41" class="mono" font-size="13" fill="#261915">SIGNAL STUDY</text>
-    <text x="833" y="41" class="mono" font-size="13" fill="#261915" text-anchor="end">FIG. 01</text>
-    <text x="549" y="249" class="mono" font-size="13" fill="#261915">INPUT</text>
-    <text x="833" y="249" class="mono" font-size="13" fill="#261915" text-anchor="end">OUTPUT</text>
-    <path d="M606 244h165m-5-3 5 3-5 3" fill="none" stroke="#6b3b31"/>
+    <path class="sweep" d="M537 53v172" fill="none" stroke="#f4f5f8" stroke-width="2" opacity="0"/>
+    <text x="549" y="41" class="mono" font-size="13" fill="#0f1633">SIGNAL STUDY</text>
+    <text x="833" y="41" class="mono" font-size="13" fill="#0f1633" text-anchor="end">FIG. 01</text>
+    <text x="549" y="249" class="mono" font-size="13" fill="#0f1633">INPUT</text>
+    <text x="833" y="249" class="mono" font-size="13" fill="#0f1633" text-anchor="end">OUTPUT</text>
+    <path d="M606 244h165m-5-3 5 3-5 3" fill="none" stroke="#2a4fb0"/>
 
     <g transform="translate(691 139)" fill="none">
       <g transform="scale(.8)">
-      <g class="spin" stroke="#412a26" stroke-width="1.3">
+      <g class="spin" stroke="#1d3c8f" stroke-width="1.3">
         <use href="#orbit" transform="rotate(-48)"/>
         <use href="#orbit" transform="rotate(-32)"/>
         <use href="#orbit" transform="rotate(-16)"/>
@@ -146,15 +146,15 @@
       </g>
       </g>
       <g transform="rotate(-25)">
-        <use href="#signal" stroke="#6b3b31" stroke-width="3"/>
-        <use class="trace" href="#signal" stroke="#fff4e9" stroke-width="2" stroke-linecap="round"/>
+        <use href="#signal" stroke="#2a4fb0" stroke-width="3"/>
+        <use class="trace" href="#signal" stroke="#f4f5f8" stroke-width="2" stroke-linecap="round"/>
         <g class="orbit-x">
           <g class="orbit-y">
-            <circle class="comet" r="5" fill="#fff4e9" stroke="#412a26" stroke-width="1.5"/>
+            <circle class="comet" r="5" fill="#f4f5f8" stroke="#1d3c8f" stroke-width="1.5"/>
           </g>
         </g>
       </g>
-      <circle r="3" fill="#412a26"/>
+      <circle r="3" fill="#1d3c8f"/>
     </g>
   </g>
 </svg>

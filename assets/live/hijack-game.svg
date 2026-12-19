@@ -32,21 +32,21 @@
     }
   </style>
   <rect x=".5" y=".5" width="619" height="104" rx="7" fill="#191719" stroke="#51474c"/>
-  <rect x="12" y="12" width="81" height="81" rx="3" fill="#ff896b"/>
-  <g fill="none" stroke="#271b18" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="12" y="12" width="81" height="81" rx="3" fill="#e62429"/>
+  <g fill="none" stroke="#0f1633" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
     <path d="M33 74V32h32v42H33l11-9h21m0-33 10-6v42l-10 6M44 32v33"/>
     <g clip-path="url(#opening)">
       <g class="peek">
         <path d="M48 49c4-5 10-5 14 0-4 5-10 5-14 0z"/>
-        <circle class="pupil" cx="55" cy="49" r="1.8" fill="#271b18" stroke="none"/>
+        <circle class="pupil" cx="55" cy="49" r="1.8" fill="#0f1633" stroke="none"/>
       </g>
     </g>
   </g>
-  <g clip-path="url(#tile)"><polygon class="shine" points="-10,0 2,0 -18,110 -30,110" fill="#fff4e9" fill-opacity=".35"/></g>
-  <path class="arrow" d="M572 58l18-18m-12 0h12v12" fill="none" stroke="#ff896b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <g clip-path="url(#tile)"><polygon class="shine" points="-10,0 2,0 -18,110 -30,110" fill="#f4f5f8" fill-opacity=".35"/></g>
+  <path class="arrow" d="M572 58l18-18m-12 0h12v12" fill="none" stroke="#e62429" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   <g font-family="Arial, 'Liberation Sans', sans-serif">
-    <text x="111" y="37" fill="#fff4e9" font-size="29" font-weight="700">HijackGame</text>
-    <text x="111" y="65" fill="#e6d8d4" font-size="23">Crouch, take cover, and peek</text>
-    <text x="111" y="90" fill="#e6d8d4" font-size="23">in a third-person Unity course.</text>
+    <text x="111" y="37" fill="#f4f5f8" font-size="29" font-weight="700">HijackGame</text>
+    <text x="111" y="65" fill="#d6d9e3" font-size="23">Crouch, take cover, and peek</text>
+    <text x="111" y="90" fill="#d6d9e3" font-size="23">in a third-person Unity course.</text>
   </g>
 </svg>
